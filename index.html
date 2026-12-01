@@ -212,6 +212,7 @@ async function submitURL() {
   const url = urlInput.value.trim();
   const result = document.getElementById('result');
   const btn = document.getElementById('submitBtn');
+  if (btn.disabled) return;
 
   if (!url) {
     result.innerHTML = `<div class="card error"><h3>⚠️ エラー</h3><p>URLを入力してください</p></div>`;
